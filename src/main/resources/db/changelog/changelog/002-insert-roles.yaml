@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: 2
+      author: vladimir
+      changes:
+        - insert:
+            tableName: roles
+            columns:
+              - column:
+                  name: uuid
+                  value: "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"
+              - column:
+                  name: role_name
+                  value: "ADMIN"
+
+        - insert:
+            tableName: roles
+            columns:
+              - column:
+                  name: uuid
+                  value: "b1eebc99-9c0b-4ef8-bb6d-6bb9bd380a12"
+              - column:
+                  name: role_name
+                  value: "USER"
